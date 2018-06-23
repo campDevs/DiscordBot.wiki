@@ -3,15 +3,15 @@
 The following document will list the commands in the order that they appear in the source.
 
 Current Commands
-+  [src/commands/assistants/LmgtfyCommand.js](#lmgtfy)
-+  [src/commands/code/FormatCommand.js](#format)
-+  [src/commands/fetch/CatusCodeCOmmand.js](#catuscode)
-+  [src/commands/SubredditTopCommand.js](#reddit)
-+  [src/commands/fun/horoscope.js](#horoscope)
-+  [src/commands/music/PlayCommand.js](#play)
-+  [src/commands/scrapers/FCCCommand.js](#fccc)
-+  [src/commands/scrapers/MDNCommands.js](#mdn)
-+  [src/commands/scrapers/PHPDocCommand.js](#phpdoc)
++  [lmgtfy](#lmgtfy)
++  [format](#format)
++  [catuscode](#catuscode)
++  [reddit](#reddit)
++  [horoscope](#horoscope)
++  [play](#play)
++  [fccc](#fccc)
++  [mdn](#mdn)
++  [phpdoc](#phpdoc)
 
 ### lmgtfy  
 Description: let me google that for you - Google for slow people  
