@@ -27,7 +27,6 @@ _examples_
 ***reddit** Pulls top posts from reddit
 
 _examples_
-+  reddit javascript top hour 5
 +  reddit news hot hour 3
 +  reddit javascript rising week 10
 
