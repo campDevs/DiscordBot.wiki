@@ -2,6 +2,18 @@
 
 The following document will list the commands in the order that they appear in the source.
 
+Current Commands
++  [[lmgtfy|#lmgtfy]]
++  format
++  catuscode
++  reddit
++  horoscope
++  play
++  fccc
++  mdn
++  phpdoc
+
+#lmgtfy
 ### src/commands/assistants/LmgtfyCommand.js   
 **lmgtfy** let me google that for you - Google for slow people
 
