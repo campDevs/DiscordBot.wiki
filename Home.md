@@ -9,7 +9,7 @@ This project is a full featured, modular, JavaScript discord bot for freeCodeCam
 
 **Discord Chat**
  
-[![Discord Chat](discord.png)](https://discordapp.com/channels/286587968179929088/430712509180149780)
+[![Discord Chat](https://github.com/campDevs/DiscordBot/blob/master/discord.png?raw=true)](https://discordapp.com/channels/286587968179929088/430712509180149780)
 
 ## Contributing
 
