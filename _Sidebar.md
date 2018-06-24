@@ -1,1 +1,1 @@
-[Source](https://github.com/campDevs/DiscordBot/tree/master/src/commands)
+[Commands source](https://github.com/campDevs/DiscordBot/tree/master/src/commands)
