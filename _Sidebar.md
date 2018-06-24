@@ -1,1 +1,1 @@
-this is a new sidebar
+[Source](https://github.com/campDevs/DiscordBot/tree/master/src/commands)
