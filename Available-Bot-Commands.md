@@ -5,17 +5,23 @@ The following list of commands are in the order they appear in the source.
 ### Current Commands
 +  **assistants**
    +  [lmgtfy](#lmgtfy)
-+  [format](#format)
-+  [catuscode](#catuscode)
-+  [reddit](#reddit)
-+  [horoscope](#horoscope)
-+  [brick](#brick)https://github.com/campDevs/DiscordBot/blob/master/src/commands/humor/BrickCommand.js
-+  [danceoff](#danceoff)https://github.com/campDevs/DiscordBot/blob/master/src/commands/humor/DanceOffCommand.js
-+  [rickroll](#rickroll)https://github.com/campDevs/DiscordBot/blob/master/src/commands/humor/RickRollCommand.js
-+  [play](#play)
-+  [fccc](#fccc)
-+  [mdn](#mdn)
-+  [phpdoc](#phpdoc)
++  **code**
+   +  [format](#format)
++  **fetch**
+   +  [catuscode](#catuscode)
+   +  [reddit](#reddit)
++  **fun**
+   +  [horoscope](#horoscope)
++  **humor**
+   +  [brick](#brick)
+   +  [danceoff](#danceoff)
+   +  [rickroll](#rickroll)
++  **music**
+   +  [play](#play)
++  **scrapers**
+   +  [fccc](#fccc)
+   +  [mdn](#mdn)
+   +  [phpdoc](#phpdoc)
 
 ### lmgtfy  
 Description: let me google that for you - Google for slow people  
@@ -56,6 +62,27 @@ _examples_
 +  horoscope capricorn
 
 [Source](https://github.com/campDevs/DiscordBot/blob/master/src/commands/fun/horoscope.js)  
+### brick  
+Description: Brick screaming
+
+_examples_
++  brick
+
+[Source](https://github.com/campDevs/DiscordBot/blob/master/src/commands/humor/BrickCommand.js)  
+### danceoff  
+Description: Dance-off
+
+_examples_
++  danceoff
+
+[Source](https://github.com/campDevs/DiscordBot/blob/master/src/commands/humor/DanceOffCommand.js)  
+### rickroll  
+Description: Rick Astley - Never Gonna Give You Up command
+
+_examples_
++  rickroll
+
+[Source](https://github.com/campDevs/DiscordBot/blob/master/src/commands/humor/RickRollCommand.js)  
 ### play  
 Description: plays a video from youtube at the provided full url  
 
@@ -84,4 +111,6 @@ _examples_
 +  phpdoc strlen
 
 [Source](https://github.com/campDevs/DiscordBot/blob/master/src/commands/scrapers/PHPDocCommand.js)  
-[ 🔙to top ](#current-commands)  
+
+
+[ 🔙to top ](#available-discordbot-commands)  
