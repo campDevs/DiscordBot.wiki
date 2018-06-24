@@ -7,13 +7,12 @@ Welcome to the DiscordBot wiki!
 
 This project is a full featured, modular, JavaScript discord bot for freeCodeCamp's unnofficial Discord chat. 
 
-**Discord Chat**
- 
+**Discord Chat**  
 [![Discord Chat](https://github.com/campDevs/DiscordBot/blob/master/discord.png?raw=true)](https://discordapp.com/channels/286587968179929088/430712509180149780)
 
 ## Contributing
 
-Read [CONTRIBUTING.md](https://github.com/campDevs/DiscordBot/wiki/Contributing) for details on setup and contributing. 
+Read [CONTRIBUTING.md](DiscordBot/wiki/Contributing)
 
 ## Deployment
 ### Glitch.com
