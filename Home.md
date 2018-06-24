@@ -13,7 +13,7 @@ This project is a full featured, modular, JavaScript discord bot for freeCodeCam
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) for details on setup and contributing. 
+Read [CONTRIBUTING.md](https://github.com/campDevs/DiscordBot/wiki/Contributing) for details on setup and contributing. 
 
 ## Deployment
 ### Glitch.com
