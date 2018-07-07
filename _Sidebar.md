@@ -3,5 +3,5 @@
 + [Commands source](https://github.com/campDevs/DiscordBot/tree/master/src/commands)
 
 [Code of Conduct](https://github.com/campDevs/DiscordBot/wiki/Code-of-Conduct)  
-[Contributing](https://github.com/campDevs/DiscordBot/wiki/Contributing)
+[Contributing](https://github.com/campDevs/DiscordBot/wiki/Contributing)  
 [License](https://github.com/campDevs/DiscordBot/blob/master/LICENSE)
