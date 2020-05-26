@@ -1,4 +1,4 @@
-[Home](DiscordBot/wiki)  
+[Home](https://github.com/campDevs/DiscordBot/wiki)  
 [Available Commands](https://github.com/campDevs/DiscordBot/wiki/Available-Bot-Commands)
 + [Commands source](https://github.com/campDevs/DiscordBot/tree/master/src/commands)
 
